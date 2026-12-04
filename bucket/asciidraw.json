@@ -1,0 +1,22 @@
+{
+    "version": "0.5.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wkoszek/asciidraw/releases/download/v0.5.0/asciidraw_0.5.0_windows_amd64.zip",
+            "bin": [
+                "asciidraw.exe"
+            ],
+            "hash": "04f4175f1e3e3c46e6b0fdbfaf6895365d715a2011e85a0b729a6941fb166b68"
+        },
+        "arm64": {
+            "url": "https://github.com/wkoszek/asciidraw/releases/download/v0.5.0/asciidraw_0.5.0_windows_arm64.zip",
+            "bin": [
+                "asciidraw.exe"
+            ],
+            "hash": "fce2809ff23f16a0fa99b5978aad12c903e0f82c9c89c4fab431f8175630346f"
+        }
+    },
+    "homepage": "https://github.com/wkoszek/asciidraw",
+    "license": "BSD-2-Clause",
+    "description": "Draw ASCII mockups in the terminal with your mouse."
+}
