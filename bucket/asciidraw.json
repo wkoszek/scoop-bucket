@@ -1,19 +1,19 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wkoszek/asciidraw/releases/download/v0.5.0/asciidraw_0.5.0_windows_amd64.zip",
+            "url": "https://github.com/wkoszek/asciidraw/releases/download/v0.6.1/asciidraw_0.6.1_windows_amd64.zip",
             "bin": [
                 "asciidraw.exe"
             ],
-            "hash": "04f4175f1e3e3c46e6b0fdbfaf6895365d715a2011e85a0b729a6941fb166b68"
+            "hash": "4b5a27c69e182d147b0864685e33a134938eb81055cc40969ea03e3ee0e4492d"
         },
         "arm64": {
-            "url": "https://github.com/wkoszek/asciidraw/releases/download/v0.5.0/asciidraw_0.5.0_windows_arm64.zip",
+            "url": "https://github.com/wkoszek/asciidraw/releases/download/v0.6.1/asciidraw_0.6.1_windows_arm64.zip",
             "bin": [
                 "asciidraw.exe"
             ],
-            "hash": "fce2809ff23f16a0fa99b5978aad12c903e0f82c9c89c4fab431f8175630346f"
+            "hash": "083e843931223647b20d64661f7e4ba61face16ec5abbaaa16064a28ea6f7e58"
         }
     },
     "homepage": "https://github.com/wkoszek/asciidraw",
